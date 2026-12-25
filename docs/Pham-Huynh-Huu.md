@@ -37,7 +37,7 @@ Câu 5: Cách lấy dữ liệu và nguồn nên ưu tiên
 4) Crowdsourcing (thuê người gắn nhãn trên Amazon Mechanical Turk)
 5) Personal Data (email cá nhân, phải có sự đồng ý)
 
-Đề không nói rõ nguồn nào ưu tiên. Mình đề xuất nhóm dùng **Public Datasets** vì miễn phí, có sẵn nhãn và không vướng quyền riêng tư.
+Đề xuất nhóm dùng **Public Datasets** vì miễn phí, có sẵn nhãn và không vướng quyền riêng tư.
 
 Nguồn nhóm nên lấy là **Enron-Spam**, có 13.496 email spam và 16.545 email thường, đủ lớn để làm TF-IDF. Bản tải nhanh: https://huggingface.co/datasets/SetFit/enron_spam
 
