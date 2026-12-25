@@ -1,4 +1,4 @@
-thư mục này mọi người báo cáo tiến độ học và tìm hiểu bài và những thứ liên quan đến bài học nha
+thư mục này mọi người báo cáo tiến độ học, tìm hiểu bài và những thứ liên quan đến bài học nha
  =======================================================================================
 công việc đầu tiên cần làm cho mỗi người: tự tạo 1 file riêng trong thư mục này bằng tên của mình và viết những thứ đã tìm hiểu được sau khi đọc qua bài lab1 yêu cầu tối thiểu:
   1: hiểu Supervised Learning là gì
