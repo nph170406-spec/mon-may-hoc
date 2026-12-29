@@ -1,1 +1,1 @@
-Chứa các file code chạy thử (đuôi .ipynb)
+Chứa các file code chạy (đuôi .ipynb)
